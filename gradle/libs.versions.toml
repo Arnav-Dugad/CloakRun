@@ -3,8 +3,8 @@
 [versions]
 # Build
 agp = "9.4.1"
-kotlin = "2.4.21"
-ksp = "2.3.12"
+kotlin = "2.5.0"
+ksp = "2.3.14"
 hilt = "2.60.1"
 spotless = "8.10.4"
 ktlint = "1.8.0"
@@ -38,7 +38,7 @@ espresso = "3.7.0"
 
 # Kotlinx
 coroutines = "1.11.0"
-serialization = "1.11.0"
+serialization = "1.13.0"
 datetime = "0.8.0"
 immutable = "0.5.2"
 
